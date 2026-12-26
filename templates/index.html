@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sachin Tyagi | Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Sachin Tyagi - B.Tech CSE student, MERN, Python and Machine Learning.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">&lt;ST/&gt;</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn small" href="{{ url_for('static', filename='files/Sachin_Tyagi_Resume.pdf') }}" download>Resume ↓</a>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="hero-text">
+      <p class="badge"><b></b> Open to relocation &amp; shift schedules</p>
+      <h1>Hi, I'm<br><span class="grad">Sachin Tyagi</span></h1>
+      <h2 class="role">I'm a <span id="typed">Software Engineer</span><em></em></h2>
+      <p>I build full-stack MERN applications and Python projects with Machine Learning. Currently pursuing B.Tech CSE at GLA University, Mathura.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View My Work →</a>
+        <a class="btn ghost" href="#contact">Hire Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/sachin-tyagi80" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sachin-tyagi80/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://leetcode.com/u/sachintyagi_800/" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="orbit o1" aria-hidden="true"></div>
+      <div class="orbit o2" aria-hidden="true"></div>
+      <div class="photo tilt">
+        <img src="{{ url_for('static', filename='img/sachin.jpg') }}" alt="Sachin Tyagi">
+        <span class="pop pop-1">⚛️ MERN Stack</span>
+        <span class="pop pop-2">🤖 Python + ML</span>
+        <span class="pop pop-3">💡 370+ LeetCode</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track"><span>Python</span><b>✦</b><span>React.js</span><b>✦</b><span>Node.js</span><b>✦</b><span>Express.js</span><b>✦</b><span>MongoDB</span><b>✦</b><span>Flask</span><b>✦</b><span>Machine Learning</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Supabase</span><b>✦</b><span>JavaScript</span><b>✦</b><span>Java</span><b>✦</b><span>Tailwind CSS</span><b>✦</b><span>Python</span><b>✦</b><span>React.js</span><b>✦</b><span>Node.js</span><b>✦</b><span>Express.js</span><b>✦</b><span>MongoDB</span><b>✦</b><span>Flask</span><b>✦</b><span>Machine Learning</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Supabase</span><b>✦</b><span>JavaScript</span><b>✦</b><span>Java</span><b>✦</b><span>Tailwind CSS</span><b>✦</b></div>
+  </div>
+
+  <section class="stats">
+    <div class="stat tilt reveal"><strong data-count="370">370</strong><i>+</i><span>LeetCode problems</span></div>
+    <div class="stat tilt reveal"><strong data-count="50">50</strong><i>+</i><span>GeeksforGeeks problems</span></div>
+    <div class="stat tilt reveal"><strong>6.8</strong><span>CGPA</span></div>
+    <div class="stat tilt reveal"><strong>2027</strong><span>Graduating batch</span></div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-pic reveal">
+      <div class="layer"></div>
+      <div class="tilt"><img src="{{ url_for('static', filename='img/sachin-about.jpg') }}" alt="Sachin Tyagi portrait" loading="lazy"></div>
+    </div>
+    <div class="reveal">
+      <span class="kicker">01 · Who I am</span>
+      <h2 class="title">About <span class="grad">Me</span></h2>
+      <p>I am an aspiring Software Engineer with hands-on experience in full-stack MERN development, RESTful APIs, and Data Structures &amp; Algorithms. I work with Python, SQL and Machine Learning (Scikit-learn, SVM, Face Recognition), along with PostgreSQL, Supabase and MongoDB.</p>
+      <p>I participated in the Guidewire DEVTrails 2026 hackathon, where I built an AI-powered insurance platform. I am a quick learner and comfortable with Git, Postman and deploying live projects.</p>
+      <div class="facts">
+        <div><small>Location</small>Dholpur, Rajasthan</div>
+        <div><small>Degree</small>B.Tech CSE</div>
+        <div><small>Email</small>sachintyagi6322@gmail.com</div>
+        <div><small>Focus</small>MERN · Python · ML</div>
+      </div>
+      <div class="actions"><a class="btn" href="{{ url_for('static', filename='files/Sachin_Tyagi_Resume.pdf') }}" download>Download Resume ↓</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <span class="kicker center">02 · My journey</span>
+    <h2 class="title reveal">Experience &amp; <span class="grad">Education</span></h2>
+    <div class="timeline">
+      <article class="card reveal">
+        <span class="date">May 2025 – Jun 2025</span>
+        <h3>Web Developer Intern</h3>
+        <p class="sub">CodSoft · Remote</p>
+        <ul>
+            <li>Designed and deployed 4 client-facing web projects (Landing Page, Calculator, Portfolio Website, Tribute Page) using HTML, CSS and JavaScript, fully responsive on mobile and desktop.</li>
+            <li>Applied DOM manipulation and input validation in the Calculator project for real-time output and error-free arithmetic.</li>
+            <li>Managed version control with GitHub and passed the InternPe Web Developer Assessment.</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <span class="date">Aug 2023 – May 2027</span>
+        <h3>B.Tech, Computer Science and Engineering</h3>
+        <p class="sub">GLA University, Mathura, Uttar Pradesh · CGPA 6.8</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <span class="kicker center">03 · What I built</span>
+    <h2 class="title reveal">Featured <span class="grad">Projects</span></h2>
+
+    <article class="project reveal">
+      <div class="shot tilt"><div class="bar"><i></i><i></i><i></i></div><img src="{{ url_for('static', filename='img/attendora.png') }}" alt="Attendora home screen"></div>
+      <div>
+        <span class="date">2026</span>
+        <h3>Attendora – AI-Based Face &amp; Voice Attendance System</h3>
+        <ul>
+            <li>AI-based attendance system with separate Teacher and Student Dashboards using Python and Streamlit.</li>
+            <li>Face Recognition with facial embeddings and SVM (Scikit-learn) for identification and FaceID login.</li>
+            <li>Resemblyzer voice embeddings for voice-based enrollment and attendance.</li>
+            <li>Supabase PostgreSQL database for students, teachers, subjects, enrollments and attendance logs.</li>
+            <li>Flask landing page on Vercel; app deployed on Streamlit Community Cloud.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn small" href="https://attendora-landing-page.vercel.app" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn small ghost" href="https://github.com/sachin-tyagi80/Attendora" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project reverse reveal">
+      <div class="shot tilt"><div class="bar"><i></i><i></i><i></i></div><div class="cover"><strong>Airbnb</strong><span>Room &amp; Home Booking · MERN</span></div></div>
+      <div>
+        <span class="date">Mar 2026</span>
+        <h3>Airbnb – Online Room &amp; Home Booking System</h3>
+        <ul>
+            <li>Full-stack booking platform with React, Tailwind CSS, Node.js, Express.js and MongoDB: room search, booking, billing and user feedback.</li>
+            <li>Secure signup/login, session management and tested RESTful APIs for user, listing and booking modules.</li>
+            <li>Responsive UI, MongoDB data management, deployed and maintained on Render.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn small" href="https://airbnb-ufgz.onrender.com/" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn small ghost" href="https://github.com/sachin-tyagi80/Airbnb" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="project reveal">
+      <div class="shot tilt"><div class="bar"><i></i><i></i><i></i></div><img src="{{ url_for('static', filename='img/medicare.png') }}" alt="MediCare home screen" loading="lazy"></div>
+      <div>
+        <span class="date">Apr 2026</span>
+        <h3>MediCare – Hospital Management System (MERN)</h3>
+        <ul>
+            <li>Role-based dashboards for Admin, Doctors and Patients with secure authentication.</li>
+            <li>JWT-based authentication with Clerk for login and session management.</li>
+            <li>Cloudinary image uploads for doctor profiles and services.</li>
+            <li>Stripe payment gateway for service and appointment payments.</li>
+            <li>Doctor management: add, update, delete, availability toggle and scheduling.</li>
+            <li>Backend with error handling, validation and a secure API structure.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn small" href="https://medicare-1-lid2.onrender.com/" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn small ghost" href="https://github.com/sachin-tyagi80/MEDICARE" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="skills">
+    <span class="kicker center">04 · My toolbox</span>
+    <div class="cube-wrap" aria-hidden="true"><div class="cube"><span>Python</span><span>React</span><span>Node</span><span>ML</span><span>SQL</span><span>Java</span></div></div>
+    <h2 class="title reveal">Technical <span class="grad">Skills</span></h2>
+    <div class="grid">
+      <div class="card tilt reveal">
+        <h3>Languages</h3>
+        <div class="chips"><span>Python</span><span>Java</span><span>C</span><span>JavaScript</span><span>SQL</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>AI/ML &amp; Computer Vision</h3>
+        <div class="chips"><span>Machine Learning</span><span>Scikit-learn</span><span>SVM</span><span>Face Recognition</span><span>Facial Embeddings</span><span>Voice Processing</span><span>Resemblyzer</span><span>Voice Embeddings</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Generative AI</h3>
+        <div class="chips"><span>Prompt Engineering</span><span>LLMs</span><span>Tokenization &amp; Context Window</span><span>Embeddings</span><span>RAG (fundamentals)</span><span>Responsible AI &amp; Privacy</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Frontend</h3>
+        <div class="chips"><span>React.js</span><span>Tailwind CSS</span><span>HTML5</span><span>CSS3</span><span>Streamlit</span><span>Responsive Web Design</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Backend</h3>
+        <div class="chips"><span>Node.js</span><span>Express.js</span><span>Flask</span><span>RESTful APIs</span><span>JWT Authentication</span><span>Session Management</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Databases</h3>
+        <div class="chips"><span>PostgreSQL</span><span>Supabase</span><span>MongoDB</span><span>MySQL</span><span>SQL</span><span>Database Integration</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Core CS</h3>
+        <div class="chips"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span></div>
+      </div>
+      <div class="card tilt reveal">
+        <h3>Tools &amp; Practices</h3>
+        <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman (API Testing)</span><span>Render</span><span>Vercel</span><span>Streamlit Community Cloud</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="title reveal">Certifications &amp; <span class="grad">Achievements</span></h2>
+    <div class="grid three">
+      <div class="card tilt reveal"><h3>Java (Basic)</h3><p>HackerRank</p></div>
+      <div class="card tilt reveal"><h3>Responsive Websites with HTML &amp; CSS</h3><p>Udemy</p></div>
+      <div class="card tilt reveal"><h3>Guidewire DEVTrails 2026</h3><p>University Hackathon (Phase 3): built Kavach, an AI-powered insurance platform for gig workers.</p></div>
+    </div>
+    <p class="platforms reveal">Coding platforms: LeetCode · GeeksforGeeks · HackerRank · HackerEarth · Codeforces</p>
+  </section>
+
+  <section class="contact reveal" id="contact">
+    <h2 class="title">Let's Build <br>Something Together</h2>
+    <p>Dholpur, Rajasthan, India</p>
+    <div class="actions">
+      <a class="btn" href="mailto:sachintyagi6322@gmail.com">sachintyagi6322@gmail.com</a>
+      <a class="btn ghost" href="tel:+918003431833">+91 8003431833</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/sachin-tyagi80" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/sachin-tyagi80/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://leetcode.com/u/sachintyagi_800/" target="_blank" rel="noopener">LeetCode</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Sachin Tyagi</footer>
+
+  <script>
+    const motion = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (motion && window.matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('.tilt').forEach(el => {
+        el.addEventListener('mousemove', e => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty('--ry', ((e.clientX - r.left) / r.width - 0.5) * 14 + 'deg');
+          el.style.setProperty('--rx', -((e.clientY - r.top) / r.height - 0.5) * 12 + 'deg');
+        });
+        el.addEventListener('mouseleave', () => {
+          el.style.removeProperty('--rx');
+          el.style.removeProperty('--ry');
+        });
+      });
+    }
+    const bar = document.querySelector('.progress');
+    addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')';
+    }, { passive: true });
+
+    if (motion) {
+      const roles = ['Software Engineer', 'MERN Developer', 'Python Developer', 'ML Enthusiast'];
+      const typed = document.getElementById('typed');
+      let r = 0, n = roles[0].length, del = true;
+      (function type() {
+        n += del ? -1 : 1;
+        typed.textContent = roles[r].slice(0, n);
+        let wait = del ? 45 : 90;
+        if (del && n === 0) { del = false; r = (r + 1) % roles.length; }
+        else if (!del && n === roles[r].length) { del = true; wait = 1600; }
+        setTimeout(type, wait);
+      })();
+    }
+
+    if (motion && 'IntersectionObserver' in window) {
+      const counter = new IntersectionObserver(list => list.forEach(en => {
+        if (!en.isIntersecting) return;
+        counter.unobserve(en.target);
+        const end = +en.target.dataset.count, t0 = performance.now();
+        (function step(t) {
+          const k = Math.max(0, Math.min((t - t0) / 1200, 1));
+          en.target.textContent = Math.round(end * k);
+          if (k < 1) requestAnimationFrame(step);
+        })(t0);
+      }));
+      document.querySelectorAll('[data-count]').forEach(el => counter.observe(el));
+    }
+
+    if (motion && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('js');
+      const io = new IntersectionObserver(list => list.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('show'); io.unobserve(en.target); }
+      }), { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    }
+  </script>
+</body>
+</html>
